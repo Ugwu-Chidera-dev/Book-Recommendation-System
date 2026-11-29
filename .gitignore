@@ -5,5 +5,4 @@ __pycache__/
 
 *.py[cod]
 .DS_Store
-data/*.csv
 data/*.zip
